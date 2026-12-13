@@ -190,6 +190,16 @@
       "show": true
     },
     {
+      "version": "v2026.12.15",
+      "hostDocs": true,
+      "show": true,
+      "info": {
+        "cli": "v0.32.0",
+        "installer": "v2026.12.15",
+        "ui-server": "v0.5.0"
+      }
+    },
+    {
       "version": "v2026.11.15",
       "hostDocs": true,
       "show": true,
@@ -202,7 +212,6 @@
     {
       "version": "v2026.11.10",
       "hostDocs": false,
-      "show": false,
       "info": {
         "cli": "v0.30.0",
         "installer": "v2026.11.10",
@@ -487,7 +496,7 @@
       }
     }
   ],
-  "latestVersion": "v2026.11.15",
+  "latestVersion": "v2026.12.15",
   "socialLinks": {
     "facebook": "https://facebook.com/appscode",
     "github": "https://github.com/kubestash",
