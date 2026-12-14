@@ -61,7 +61,7 @@
     },
     "spec": {
       "replicas": 3,
-      "version": "4.2.0",
+      "version": "4.4.0",
       "storageType": "Durable",
       "storage": {
         "storageClassName": "standard",
