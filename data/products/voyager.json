@@ -132,6 +132,15 @@
       "show": true
     },
     {
+      "version": "v2026.12.21",
+      "hostDocs": true,
+      "show": true,
+      "info": {
+        "cli": "v0.2.0",
+        "installer": "v2026.12.21"
+      }
+    },
+    {
       "version": "v2026.3.23",
       "hostDocs": true,
       "show": true,
@@ -479,7 +488,7 @@
       "hostDocs": false
     }
   ],
-  "latestVersion": "v2026.3.23",
+  "latestVersion": "v2026.12.21",
   "socialLinks": {
     "facebook": "https://facebook.com/appscode",
     "github": "https://github.com/voyagermesh/voyager",
